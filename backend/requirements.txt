@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+psycopg2-binary
+neo4j
+python-dotenv
+pydantic[email]
+passlib[bcrypt]
+python-jose[cryptography]
+pytest
+httpx
